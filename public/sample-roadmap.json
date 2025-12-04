@@ -1,0 +1,39 @@
+{
+    "title": "Изучение React Framework",
+    "description": "Полное руководство по изучению React.js от основ до продвинутого уровня",
+    "topics": [
+        {
+            "id": "1",
+            "title": "Основы JavaScript",
+            "description": "Изучите основы JavaScript: переменные, функции, объекты, массивы",
+            "links": [
+                "https://learn.javascript.ru/"
+            ],
+            "status": "not-started",
+            "userNote": "",
+            "dueDate": ""
+        },
+        {
+            "id": "2",
+            "title": "JSX и Компоненты",
+            "description": "Понимание синтаксиса JSX и создание React компонентов",
+            "links": [
+                "https://ru.reactjs.org/docs/introducing-jsx.html"
+            ],
+            "status": "in-progress",
+            "userNote": "Начал изучение синтаксиса JSX",
+            "dueDate": "2024-12-15"
+        },
+        {
+            "id": "3",
+            "title": "Состояние и Пропсы",
+            "description": "Управление состоянием компонента и передача пропсов",
+            "links": [
+                "https://ru.reactjs.org/docs/state-and-lifecycle.html"
+            ],
+            "status": "completed",
+            "userNote": "Выполнил упражнения по управлению состоянием",
+            "dueDate": "2024-11-30"
+        }
+    ]
+}
